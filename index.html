@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerDrill - Furadeiras Profissionais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header --> 
+    <header>
+        <div class="header-container">
+            <div class="logo">🪛 Site de tecnologia sem fio</div>
+            <nav>
+                <a href="produtos.html">Produtos</a>
+                <a href="caracteristica.html">Características</a>
+                <a href="contatos.html">Contato</a>
+                <a href="tecnologia Brushless.html">Tecnologia Brushless</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Furadeiras,Parafusadeiras e Martelo Rompedor Importados.</h1>
+                <h1>Esmerilhadeira e Roçadeira (Portátil)</h1>
+                <p>Potência, precisão e durabilidade em cada broca</p>
+            </div>
+            <div class="hero-image">
+                
+                
+                    <defs>
+                        <linearGradient id="drillHandle" x1="0%" y1="0%" x2="100%">
+                            <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="drillMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#c0c0c0;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#808080;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- Cabo da furadeira -->
+                    <path d="M 60 100 L 60 200 Q 60 220 75 220 L 125 220 Q 140 220 140 200 L 140 100 Z" 
+                          fill="url(#drillHandle)" stroke="#1e40af" stroke-width="2"/>
+                    
+                    <!-- Botão de gatilho -->
+                    <ellipse cx="75" cy="180" rx="12" ry="18" fill="#1e40af" opacity="0.7"/>
+                    
+                    <!-- Textura do cabo (grip) -->
+                    <line x1="70" y1="110" x2="130" y2="110" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                    <line x1="70" y1="125" x2="130" y2="125" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                    <line x1="70" y1="140" x2="130" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                    <line x1="70" y1="155" x2="130" y2="155" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                    
+                    <!-- Tubo de conexão (gear case) -->
+                    <rect x="75" y="80" width="50" height="25" rx="5" fill="#404040" stroke="#202020" stroke-width="1"/>
+                    <ellipse cx="100" cy="80" rx="25" ry="6" fill="#505050"/>
+                    
+                    <!-- Motor gear (engrenagem visível) -->
+                    <circle cx="100" cy="92" r="12" fill="#606060" stroke="#303030" stroke-width="1"/>
+                    <circle cx="100" cy="92" r="10" fill="url(#drillMetal)"/>
+                    
+                    <!-- Dentes da engrenagem -->
+                    <g stroke="#505050" stroke-width="1.5" stroke-linecap="round">
+                        <line x1="100" y1="80" x2="100" y2="75"/>
+                        <line x1="108" y1="82" x2="112" y2="78"/>
+                        <line x1="112" y1="92" x2="118" y2="92"/>
+                        <line x1="108" y1="102" x2="112" y2="106"/>
+                        <line x1="100" y1="104" x2="100" y2="110"/>
+                        <line x1="92" y1="102" x2="88" y2="106"/>
+                        <line x1="88" y1="92" x2="82" y2="92"/>
+                        <line x1="92" y1="82" x2="88" y2="78"/>
+                    </g>
+                    
+                    <!-- Mandril (chuck) - parte que segura a broca -->
+                    <rect x="90" y="60" width="20" height="18" rx="3" fill="#505050" stroke="#303030" stroke-width="1"/>
+                    <circle cx="100" cy="65" r="7" fill="#707070" stroke="#404040" stroke-width="0.5"/>
+                    <circle cx="100" cy="65" r="5" fill="#808080"/>
+                    
+                    <!-- Aberturas do mandril -->
+                    <line x1="95" y1="58" x2="95" y2="72" stroke="#303030" stroke-width="1.5"/>
+                    <line x1="100" y1="58" x2="100" y2="72" stroke="#303030" stroke-width="1.5"/>
+                    <line x1="105" y1="58" x2="105" y2="72" stroke="#303030" stroke-width="1.5"/>
+                    
+                    <!-- Broca (drill bit) -->
+                    <g>
+                        <!-- Haste da broca -->
+                        <rect x="98" y="35" width="4" height="25" fill="#a0a0a0" stroke="#606060" stroke-width="0.5"/>
+                        <!-- Ponta da broca (helix) -->
+                        <path d="M 99 35 Q 95 30 100 25 Q 105 30 100 35" fill="#a0a0a0" stroke="#606060" stroke-width="0.5"/>
+                        <path d="M 101 35 Q 105 30 100 25 Q 95 30 100 35" fill="#808080" stroke="#505050" stroke-width="0.5"/>
+                        <!-- Ponta afiada -->
+                        <polygon points="100,18 98,25 102,25" fill="#707070" stroke="#505050" stroke-width="0.5"/>
+                    </g>
+                    
+                    <!-- Brilho na carcaça -->
+                    <ellipse cx="95" cy="85" rx="4" ry="8" fill="rgba(255,255,255,0.3)"/>
+                    
+                    <!-- Sombra -->
+                    <ellipse cx="100" cy="240" rx="55" ry="10" fill="rgba(0,0,0,0.15)"/>
+                </svg>
+                <img src="ChatGPT Image 14 de jan. de 2026, 21_40_49.png" alt="Furadeira Profissional" style="max-width: 100%; max-height: 400px; object-fit: contain; display: block; margin: 0 auto;">
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
